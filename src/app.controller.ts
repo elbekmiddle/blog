@@ -4,7 +4,7 @@ import {  BlogService } from './blog/blog.service';
 
 @Controller()
 export class AppController {
-  constructor(private readonly appService: AppService, readonly blogService: BlogService) {}
+  constructor(private readonly appService: AppService) {}
 
   @Get()
   getHello(): string {
