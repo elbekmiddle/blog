@@ -1,6 +1,15 @@
+import { IsString, IsNotEmpty, IsOptional } from 'class-validator';
+
 export class BlogDto {
-  id!: number;
+  @IsString()
+  @IsNotEmpty()
   title!: string;
-  desc!: string;
+
+  @IsString()
+  @IsNotEmpty()
   excerpt!: string;
+
+  @IsString()
+  @IsNotEmpty()
+  description!: string;
 }
