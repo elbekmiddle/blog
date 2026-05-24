@@ -10,8 +10,4 @@ export class AppController {
   getHello(): string {
     return this.appService.getHello();
   }
-  @Get('api/v1/blog')
-  getBlogData() {
-    return this.blogService.getBlogData();
-  }
 }

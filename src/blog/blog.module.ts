@@ -3,9 +3,8 @@ import { BlogService } from 'src/blog/blog.service'
 import { BlogController } from './blog.controller';
 
 @Module({
-	providers: [BlogService],
-	exports: [BlogService],
-	controllers: [BlogController]
+  controllers: [BlogController],
+  providers: [BlogService],
+  exports: [BlogService],
 })
-
 export class BlogModule {}
